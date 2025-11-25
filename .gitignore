@@ -1,0 +1,43 @@
+dist
+node_modules
+.env
+.DS_Store
+logs
+*.log
+coverage
+
+# Ignore IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# Ignore OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Ignore build artifacts
+build/
+tmp/
+*.bak
+
+# Ignore test output
+test-output/    
+
+
+
+# Ignore dependency directories
+jspm_packages/  
+bower_components/
+# Ignore npm debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+# Ignore lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Ignore environment-specific files
+.env.local
+.env.development.local
