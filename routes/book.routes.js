@@ -5,11 +5,11 @@ const {
   bookDeleteController,
   bookUpdateController,
 } = require("../controllers/book.controller");
+const upload = require("../middleware/upload");
 
 const router = express.Router();
-
 // Add a new book
-router.post("/addbook", bookStoreController);
+router.post("/addbook", upload.single('ProfileImage'), bookStoreController);
 router.get("/getbook", bookListController);
 router.delete("/deletebook/:id", bookDeleteController);
 router.put("/updatebook/:id", bookUpdateController);

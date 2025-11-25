@@ -22,6 +22,9 @@ const bookSchema = new schema({
     type: Date,
 
   },
+  ProfileImage: {
+    type: String,
+  },  
 });
 
 module.exports = mongoose.model("Book", bookSchema);
